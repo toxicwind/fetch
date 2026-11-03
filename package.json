@@ -1,0 +1,16 @@
+{
+  "name": "fetch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "fetch — the dog fetches the data and brings it pretty: text-doesn't-fit → beautiful dark HTML page (metrics, audits, dumps). Cached renders, /json, PUT /page/:name, ?refresh. The kelpie pen's presenting surface.",
+  "license": "MIT",
+  "engines": { "bun": ">=1.4.3" },
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {},
+  "keywords": ["aesthetic-pages", "dashboard", "html", "kelpie"]
+}
